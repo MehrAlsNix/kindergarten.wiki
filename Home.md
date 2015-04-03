@@ -10,6 +10,3 @@ Show list of available commands:
 
     $ bin/kindergarten --list
 
-### analyse
-
-### compare
