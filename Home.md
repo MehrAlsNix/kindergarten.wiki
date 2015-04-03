@@ -1,6 +1,10 @@
-The mehralsnix kindergarten is a framework to compare different callables.
+The mehralsnix kindergarten is a framework to analyze/compare different callables.
 
-## Common commands
+## Installation
+
+    $ composer require-dev MehrAlsNix/kindergarten
+
+## Usage
 
 Show help:
 
